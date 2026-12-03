@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Локальная база данных
+data/*.db
+data/*.db-journal
+data/*.sqlite
+
+# Служебные файлы IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Локальные копии отчёта, открытые в Word
+/OMIS_lab2_Виртуальная_Прогулка.docx
+/OMIS_lab2_Виртуальная_Прогулка_обновлённая.docx
+/docs/report/archive/
+
+# Логи и временные файлы
+*.log
+*.tmp
