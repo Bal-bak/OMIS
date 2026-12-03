@@ -177,7 +177,7 @@ class TravelerView(ViewInterface):
       ).pack(side=tk.LEFT, padx=3)
 
   def _load_panorama_image(self, file_url: str, target_h: int):
-    path = Path(file_url)
+    path = Path(file_url.replace("\\", "/"))
     if not path.is_file():
       return None
     try:
